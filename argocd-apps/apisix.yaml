@@ -21,6 +21,8 @@ spec:
               secretName: apisix-admin-key
         etcd:
           replicaCount: 1
+          preUpgradeJob:
+            enabled: false
   - repoURL: https://github.com/bluemex/gitops-lab
     targetRevision: main
     path: apps/apisix
